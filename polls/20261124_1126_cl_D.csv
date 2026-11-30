@@ -1,10 +1,10 @@
 candidat,intentions,erreur_sup,erreur_inf
-Marine Le Pen,35,,
-Jean-Luc Mélenchon,22,,
-Édouard Philippe,15.5,,
-Raphaël Glucksmann,13,,
-Éric Zemmour,5.5,,
-Nicolas Dupont-Aignan,3.5,,
-Marine Tondelier,2.5,,
-Fabien Roussel,2.5,,
-Nathalie Arthaud,0.5,,
+Marine Le Pen,35,2.39,-2.39
+Jean-Luc Mélenchon,22,2.07,-2.07
+Édouard Philippe,15.5,1.81,-1.81
+Raphaël Glucksmann,13,1.68,-1.68
+Éric Zemmour,5.5,1.14,-1.14
+Nicolas Dupont-Aignan,3.5,0.92,-0.92
+Marine Tondelier,2.5,0.78,-0.78
+Fabien Roussel,2.5,0.78,-0.78
+Nathalie Arthaud,0.5,0.35,-0.35
