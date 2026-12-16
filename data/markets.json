@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-16T02:37:20.536Z",
+  "collectedAt": "2026-12-16T17:32:35.236Z",
   "sources": {
     "polymarket": "https://polymarket.com/event/next-french-presidential-election",
     "kalshi": "https://kalshi.com/markets/kxfrenchpres/french-presidential-election"
@@ -9,13 +9,13 @@
     "status": {
       "polymarket": {
         "mode": "live",
-        "asOf": "2026-12-16T02:37:19.909Z",
-        "checkedAt": "2026-12-16T02:37:19.909Z"
+        "asOf": "2026-12-16T17:32:34.689Z",
+        "checkedAt": "2026-12-16T17:32:34.689Z"
       },
       "kalshi": {
         "mode": "live",
-        "asOf": "2026-12-16T02:37:19.950Z",
-        "checkedAt": "2026-12-16T02:37:19.950Z"
+        "asOf": "2026-12-16T17:32:34.741Z",
+        "checkedAt": "2026-12-16T17:32:34.741Z"
       }
     },
     "history": {
@@ -963,7 +963,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 44
+            "cents": 43.3
           }
         ],
         "philippe": [
@@ -2919,7 +2919,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 10.5
+            "cents": 9.5
           }
         ],
         "glucksmann": [
@@ -3869,7 +3869,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 2.1
+            "cents": 2.3
           }
         ],
         "hollande": [
@@ -4831,7 +4831,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 3.2
+            "cents": 3.4
           }
         ],
         "attal": [
@@ -5809,7 +5809,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 0.4
+            "cents": 0.3
           }
         ],
         "retailleau": [
@@ -11613,7 +11613,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 36
+            "cents": 35.8
           }
         ],
         "bardella": [
@@ -12567,7 +12567,7 @@
           },
           {
             "day": "2026-12-16",
-            "cents": 1.6
+            "cents": 1.7
           }
         ]
       },
@@ -21691,17 +21691,17 @@
       }
     },
     "polymarket": {
-      "lepen": 44,
-      "bardella": 1.6,
+      "lepen": 43.3,
+      "bardella": 1.7,
       "zemmour": 0.1,
       "philippe": 0.1,
-      "lisnard": 36,
+      "lisnard": 35.8,
       "ruffin": 0.1,
-      "attal": 0.4,
+      "attal": 0.3,
       "retailleau": 0.1,
-      "hollande": 3.2,
-      "glucksmann": 2.1,
-      "melenchon": 10.5,
+      "hollande": 3.4,
+      "glucksmann": 2.3,
+      "melenchon": 9.5,
       "tondelier": 0.1,
       "roussel": 0.1,
       "villepin": 1.6,
