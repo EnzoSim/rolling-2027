@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-20T12:49:56.709Z",
+  "collectedAt": "2026-12-21T16:08:17.045Z",
   "sources": {
     "polymarket": "https://polymarket.com/event/next-french-presidential-election",
     "kalshi": "https://kalshi.com/markets/kxfrenchpres/french-presidential-election"
@@ -9,13 +9,13 @@
     "status": {
       "polymarket": {
         "mode": "live",
-        "asOf": "2026-12-20T12:49:55.716Z",
-        "checkedAt": "2026-12-20T12:49:55.716Z"
+        "asOf": "2026-12-21T16:08:16.453Z",
+        "checkedAt": "2026-12-21T16:08:16.453Z"
       },
       "kalshi": {
         "mode": "live",
-        "asOf": "2026-12-20T12:49:55.760Z",
-        "checkedAt": "2026-12-20T12:49:55.760Z"
+        "asOf": "2026-12-21T16:08:16.498Z",
+        "checkedAt": "2026-12-21T16:08:16.498Z"
       }
     },
     "history": {
@@ -980,6 +980,10 @@
           {
             "day": "2026-12-20",
             "cents": 46.2
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 46.8
           }
         ],
         "philippe": [
@@ -1994,6 +1998,10 @@
           {
             "day": "2026-12-20",
             "cents": 0.1
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 0.1
           }
         ],
         "melenchon": [
@@ -2968,6 +2976,10 @@
           {
             "day": "2026-12-20",
             "cents": 9.5
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 8.5
           }
         ],
         "glucksmann": [
@@ -3934,6 +3946,10 @@
           {
             "day": "2026-12-20",
             "cents": 2.9
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 2.7
           }
         ],
         "hollande": [
@@ -4911,6 +4927,10 @@
           },
           {
             "day": "2026-12-20",
+            "cents": 2.8
+          },
+          {
+            "day": "2026-12-21",
             "cents": 2.8
           }
         ],
@@ -5906,6 +5926,10 @@
           {
             "day": "2026-12-20",
             "cents": 0.4
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 0.3
           }
         ],
         "retailleau": [
@@ -6920,6 +6944,10 @@
           {
             "day": "2026-12-20",
             "cents": 0.1
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 0.1
           }
         ],
         "tondelier": [
@@ -7886,6 +7914,10 @@
           {
             "day": "2026-12-20",
             "cents": 0.1
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 0.1
           }
         ],
         "zemmour": [
@@ -8847,6 +8879,10 @@
           },
           {
             "day": "2026-12-20",
+            "cents": 0.1
+          },
+          {
+            "day": "2026-12-21",
             "cents": 0.1
           }
         ],
@@ -9810,6 +9846,10 @@
           {
             "day": "2026-12-20",
             "cents": 1.4
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 1.6
           }
         ],
         "roussel": [
@@ -10820,6 +10860,10 @@
           {
             "day": "2026-12-20",
             "cents": 0.1
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 0.1
           }
         ],
         "lisnard": [
@@ -11806,6 +11850,10 @@
           {
             "day": "2026-12-20",
             "cents": 31.2
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 29.8
           }
         ],
         "bardella": [
@@ -12776,6 +12824,10 @@
           {
             "day": "2026-12-20",
             "cents": 1.9
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 1.7
           }
         ]
       },
@@ -13800,6 +13852,10 @@
           {
             "day": "2026-12-20",
             "cents": 47.5
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 48.5
           }
         ],
         "philippe": [
@@ -14786,6 +14842,10 @@
           {
             "day": "2026-12-20",
             "cents": 1.8
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 1.7
           }
         ],
         "melenchon": [
@@ -15756,6 +15816,10 @@
           {
             "day": "2026-12-20",
             "cents": 9.3
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 9.1
           }
         ],
         "hollande": [
@@ -16525,6 +16589,10 @@
           },
           {
             "day": "2026-12-20",
+            "cents": 2.5
+          },
+          {
+            "day": "2026-12-21",
             "cents": 2.5
           }
         ],
@@ -17531,6 +17599,10 @@
           },
           {
             "day": "2026-12-20",
+            "cents": 0.3
+          },
+          {
+            "day": "2026-12-21",
             "cents": 0.3
           }
         ],
@@ -18566,6 +18638,10 @@
           {
             "day": "2026-12-20",
             "cents": 0.3
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 0.3
           }
         ],
         "zemmour": [
@@ -19251,6 +19327,10 @@
           },
           {
             "day": "2026-12-20",
+            "cents": 0.3
+          },
+          {
+            "day": "2026-12-21",
             "cents": 0.3
           }
         ],
@@ -20234,6 +20314,10 @@
           {
             "day": "2026-12-20",
             "cents": 1
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 1
           }
         ],
         "lisnard": [
@@ -21012,6 +21096,10 @@
           {
             "day": "2026-12-20",
             "cents": 31.5
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 30.5
           }
         ],
         "bardella": [
@@ -22054,25 +22142,29 @@
           {
             "day": "2026-12-20",
             "cents": 1.7
+          },
+          {
+            "day": "2026-12-21",
+            "cents": 1.7
           }
         ]
       }
     },
     "polymarket": {
-      "lepen": 46.2,
-      "bardella": 1.9,
+      "lepen": 46.8,
+      "bardella": 1.7,
       "zemmour": 0.1,
       "philippe": 0.1,
-      "lisnard": 31.2,
+      "lisnard": 29.8,
       "ruffin": 0.1,
-      "attal": 0.4,
+      "attal": 0.3,
       "retailleau": 0.1,
       "hollande": 2.8,
-      "glucksmann": 2.9,
-      "melenchon": 9.5,
+      "glucksmann": 2.7,
+      "melenchon": 8.5,
       "tondelier": 0.1,
       "roussel": 0.1,
-      "villepin": 1.4,
+      "villepin": 1.6,
       "knafo": 0.2,
       "lecornu": 0.1
     },
@@ -22080,18 +22172,18 @@
       "glucksmann": null,
       "tondelier": null,
       "roussel": null,
-      "melenchon": 9.3,
+      "melenchon": 9.1,
       "retailleau": 0.3,
       "attal": 0.3,
       "zemmour": 0.3,
       "hollande": 2.5,
-      "lepen": 47.5,
+      "lepen": 48.5,
       "bardella": 1.7,
       "villepin": 1,
       "knafo": 0.3,
-      "lisnard": 31.5,
+      "lisnard": 30.5,
       "lecornu": 0.3,
-      "philippe": 1.8,
+      "philippe": 1.7,
       "ruffin": 0.3
     }
   }
